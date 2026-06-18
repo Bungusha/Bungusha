@@ -1,5 +1,5 @@
 
-# Hi there👋, I'm Sospeter
+# Hi there👋, I'm Sospeter Bungusha
 
 ## About Me
 - I'm from Nairobi and currently learning computer programming at Mahanaim College.
